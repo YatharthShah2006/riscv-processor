@@ -35,12 +35,9 @@ This project explores the design and implementation of a RISC-V processor using 
 ```text
 .
 ├── circuits/
-│   ├── multicycle_riscv_design.circ
-│   ├── two_stage_pipelined_processor.circ
-│   └── branch_predictor.circ
-│
-├── docs/
-│   └── Branch_Predictor_report.pdf
+│   ├── Multi_Cycle_Processor.circ
+│   ├── Pipelined_Riscv_Processor.circ
+│   └── Branch_Prediction.circ
 │
 └── README.md
 ```
@@ -59,7 +56,7 @@ The circuit files included in this repository use the `.circ` format and can be 
 2. Clone this repository:
 
 ```bash
-git clone https://github.com/ananyanaik06/riscv-processor-design-logisim.git
+git clone https://github.com/YatharthShah2006/riscv-processor.git
 ```
 
 3. Open any of the `.circ` files from the `circuits/` directory using Logisim Evolution.
@@ -69,10 +66,9 @@ git clone https://github.com/ananyanaik06/riscv-processor-design-logisim.git
 
 | File                               | Description                         |
 | ---------------------------------- | ----------------------------------- |
-| multicycle_riscv_design.circ       | Multi-cycle RISC-V processor        |
-| two_stage_pipelined_processor.circ | Pipelined RISC-V processor          |
-| branch_predictor.circ              | Dynamic branch prediction subsystem |
-| Branch_Predictor_report.pdf        | Design report and analysis          |
+| Multi_Cycle_Processor.circ         | Multi-cycle RISC-V processor        |
+| Pipelined_Riscv_Processor.circ     | Pipelined RISC-V processor          |
+| Branch_Prediction.circ             | Dynamic branch prediction subsystem |
 
 ## Concepts Implemented
 
@@ -94,4 +90,4 @@ git clone https://github.com/ananyanaik06/riscv-processor-design-logisim.git
 
 ## Author
 
-Ananya Naik
+Yatharth Shah
